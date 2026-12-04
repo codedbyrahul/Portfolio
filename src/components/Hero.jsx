@@ -33,7 +33,7 @@ export function Hero(){
         <motion.div initial={{opacity:0, scale:.96}} animate={{opacity:1, scale:1}} transition={{duration:.7, delay:.15}}>
           <div className="relative mx-auto max-w-md">
             <div className="absolute -inset-5 bg-gradient-to-r from-violet-200 to-fuchsia-100 rounded-[2rem] blur-xl opacity-70"></div>
-            <img className="relative rounded-[2rem] w-full aspect-[4/4.2] object-cover object-top ring-1 ring-white/10" src={`${import.meta.env.BASE_URL}images/self.jpeg`} alt="Rahul Singh"/>
+            <img className="relative rounded-[2rem] w-full aspect-[3/2] object-cover object-top ring-1 ring-white/10" src={`${import.meta.env.BASE_URL}images/self.JPG`} alt="Rahul Singh"/>
           </div>
         </motion.div>
       </div>
